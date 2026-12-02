@@ -26,7 +26,7 @@ Currently working in the **Account Management** squad at **Betclic Group**, craf
 
 | Layer | Technologies & Practices |
 | :--- | :--- |
-| **Core** | `C#` · `.NET 8` · `ASP.NET Core` · `REST APIs` |
+| **Core** | `C#` · `.NET` · `ASP.NET Core` · `REST APIs` |
 | **Data** | `SQL Server` · `Entity Framework Core` · `Dapper` |
 | **Architecture** | `Clean Architecture` · `DDD` · `CQRS` · `SOLID` |
 | **Tooling** | `Git` · `Docker` · `Azure DevOps` |
