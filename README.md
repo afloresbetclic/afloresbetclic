@@ -60,22 +60,6 @@ Currently working in the **Account Management** squad at **Betclic Group**, craf
 
 ---
 
-### 🎮 Take a Break — Challenge the Backend Bot
-
-Click any empty square below to open a pre-filled GitHub Issue and submit it — a **GitHub Action** plays your move (`❌`), replies (`⭕`), and updates this board automatically.
-
-<!-- GAME:START -->
-| | | |
-| :---: | :---: | :---: |
-| [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A1&body=Click+%22Create%22+to+play+square+1!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A2&body=Click+%22Create%22+to+play+square+2!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A3&body=Click+%22Create%22+to+play+square+3!) |
-| [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A4&body=Click+%22Create%22+to+play+square+4!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A5&body=Click+%22Create%22+to+play+square+5!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A6&body=Click+%22Create%22+to+play+square+6!) |
-| [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A7&body=Click+%22Create%22+to+play+square+7!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A8&body=Click+%22Create%22+to+play+square+8!) | [⬜](https://github.com/afloresbetclic/afloresbetclic/issues/new?title=tictactoe%3Amove%3A9&body=Click+%22Create%22+to+play+square+9!) |
-
-**Status:** Your turn (`❌`) · **Scoreboard:** Visitors `0` — Bot `0` — Draws `0`
-<!-- GAME:END -->
-
----
-
 ### 📫 Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/anthony-551ba4150/)
