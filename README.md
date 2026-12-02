@@ -63,7 +63,6 @@ Currently working in the **Account Management** squad at **Betclic Group**, craf
 ### 📫 Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/anthony-551ba4150/)
-- 💌 [a.flores@betclicgroup.com](mailto:a.flores@betclicgroup.com)
 
 <br/>
 
